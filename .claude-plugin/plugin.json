@@ -1,6 +1,6 @@
 {
   "name": "innovestrum-standards",
-  "description": "InnoVestrum engineering standards as always-on rules for every session and subagent, plus a few field-tested skills",
+  "description": "Field-tested InnoVestrum skills, including create-a-repo, which writes the engineering standards into a new repo's own AGENTS.md",
   "author": {
     "name": "InnoVestrum",
     "url": "https://github.com/InnoVestrum"
@@ -8,5 +8,5 @@
   "homepage": "https://github.com/InnoVestrum/agent-skills",
   "repository": "https://github.com/InnoVestrum/agent-skills",
   "license": "MIT",
-  "keywords": ["engineering-standards", "clean-code", "solid", "12-factor", "research", "github"]
+  "keywords": ["repo-bootstrap", "engineering-standards", "clean-code", "solid", "12-factor", "research", "github"]
 }
