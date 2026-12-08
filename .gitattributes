@@ -1,2 +1,1 @@
-# LF everywhere: a CRLF checkout breaks hooks/standards.sh under sh.
 * text=auto eol=lf
