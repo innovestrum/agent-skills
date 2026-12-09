@@ -19,7 +19,7 @@ claude plugin install innovestrum-standards@innovestrum
 codex plugin marketplace add InnoVestrum/agent-skills
 ```
 
-Then `/plugins` → install **innovestrum-standards**. While the transition hook below exists, `/hooks` → review and trust it; an update that changes the hook script needs the trust again.
+Then `/plugins` → install **innovestrum-standards**.
 
 ## Upgrading from the symlink installer
 
@@ -41,10 +41,6 @@ Then delete the old clone, `~/.agents/agent-skills` by default. On Windows the s
 | Codex | `codex plugin marketplace upgrade innovestrum` |
 
 ## What's inside
-
-**Standards hook (transition).** A hook prints `standards.md` at `SessionStart` and `SubagentStart` for repos that don't carry the standards yet.
-
-> TODO(standards-inline): delete this paragraph with the hook once cruiso, keelboard, keelson and innovestrum-infrastructure carry the standards in their own `AGENTS.md`.
 
 **Skills**
 
